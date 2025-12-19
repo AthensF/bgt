@@ -1,12 +1,19 @@
-# Why is this not *the* solution for BGT?
+# Recreating IBM Clais - analysis
 
-## It is
+## Jan-05-26
+### Features - to come
+Within Time period
+Expand rule types
+  - MutuallyExclusive
+  - Non-coverage
+
+## Dec-19-25
+
+### Features
 
 1. You can check a claim and run it across a whole gamut of rules (1 claim to many rules).
 2. Traces which rule it violated.
 3. IBM Clais-style triples + dict format for querying.
-
-## It's not
 
 ### Limitations
 
